@@ -31,178 +31,178 @@
 
   <!-- Header -->
   <text x="72" y="38" font-family="'Segoe UI', 'SF Pro Display', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#6a6a80" letter-spacing="3" text-transform="uppercase">TRACK OF THE DAY</text>
-  <text x="72" y="54" font-family="'Segoe UI', sans-serif" font-size="10" fill="#6a6a80" opacity="0.5">December 05, 2026</text>
+  <text x="72" y="54" font-family="'Segoe UI', sans-serif" font-size="10" fill="#6a6a80" opacity="0.5">December 06, 2026</text>
 
   <!-- Divider line -->
   <line x1="24" y1="68" x2="456" y2="68" stroke="url(#accentGrad)" stroke-opacity="0.2" stroke-width="1"/>
 
   <!-- Waveform visualizer -->
   <g filter="url(#glow)" opacity="0.9">
-    <rect x="20.0" y="126.4" width="8" height="17.2" rx="4" fill="#8070a0" opacity="0.77">
-      <animate attributeName="height" values="17.2;6.88;20.639999999999997;10.319999999999999;17.2" dur="1.5s" repeatCount="indefinite" begin="0.0s"/>
-      <animate attributeName="y" values="126.4;131.56;124.68;129.84;126.4" dur="1.5s" repeatCount="indefinite" begin="0.0s"/>
+    <rect x="20.0" y="125.25" width="8" height="19.5" rx="4" fill="#8070a0" opacity="0.80">
+      <animate attributeName="height" values="19.5;7.800000000000001;23.4;11.7;19.5" dur="1.5s" repeatCount="indefinite" begin="0.0s"/>
+      <animate attributeName="y" values="125.25;131.1;123.3;129.15;125.25" dur="1.5s" repeatCount="indefinite" begin="0.0s"/>
     </rect>
-    <rect x="31.0" y="130.05" width="8" height="9.9" rx="4" fill="#8070a0" opacity="0.65">
-      <animate attributeName="height" values="9.9;3.9600000000000004;11.88;5.94;9.9" dur="1.8s" repeatCount="indefinite" begin="0.08s"/>
-      <animate attributeName="y" values="130.05;133.02;129.06;132.03;130.05" dur="1.8s" repeatCount="indefinite" begin="0.08s"/>
+    <rect x="31.0" y="125.05" width="8" height="19.9" rx="4" fill="#8070a0" opacity="0.81">
+      <animate attributeName="height" values="19.9;7.96;23.88;11.94;19.9" dur="1.8s" repeatCount="indefinite" begin="0.08s"/>
+      <animate attributeName="y" values="125.05;131.02;123.06;129.03;125.05" dur="1.8s" repeatCount="indefinite" begin="0.08s"/>
     </rect>
-    <rect x="42.0" y="124.2" width="8" height="21.6" rx="4" fill="#8070a0" opacity="0.84">
-      <animate attributeName="height" values="21.6;8.64;25.92;12.96;21.6" dur="2.1s" repeatCount="indefinite" begin="0.16s"/>
-      <animate attributeName="y" values="124.2;130.68;122.03999999999999;128.52;124.2" dur="2.1s" repeatCount="indefinite" begin="0.16s"/>
+    <rect x="42.0" y="126.55" width="8" height="16.9" rx="4" fill="#8070a0" opacity="0.76">
+      <animate attributeName="height" values="16.9;6.76;20.279999999999998;10.139999999999999;16.9" dur="2.1s" repeatCount="indefinite" begin="0.16s"/>
+      <animate attributeName="y" values="126.55;131.62;124.86;129.93;126.55" dur="2.1s" repeatCount="indefinite" begin="0.16s"/>
     </rect>
-    <rect x="53.0" y="128.45" width="8" height="13.1" rx="4" fill="#8070a0" opacity="0.70">
-      <animate attributeName="height" values="13.1;5.24;15.719999999999999;7.859999999999999;13.1" dur="2.4s" repeatCount="indefinite" begin="0.24s"/>
-      <animate attributeName="y" values="128.45;132.38;127.14;131.07;128.45" dur="2.4s" repeatCount="indefinite" begin="0.24s"/>
+    <rect x="53.0" y="121.25" width="8" height="27.5" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.5;11.0;33.0;16.5;27.5" dur="2.4s" repeatCount="indefinite" begin="0.24s"/>
+      <animate attributeName="y" values="121.25;129.5;118.5;126.75;121.25" dur="2.4s" repeatCount="indefinite" begin="0.24s"/>
     </rect>
-    <rect x="64.0" y="120.6" width="8" height="28.8" rx="4" fill="#8070a0" opacity="0.95">
-      <animate attributeName="height" values="28.8;11.520000000000001;34.56;17.28;28.8" dur="2.7s" repeatCount="indefinite" begin="0.32s"/>
-      <animate attributeName="y" values="120.6;129.24;117.72;126.36;120.6" dur="2.7s" repeatCount="indefinite" begin="0.32s"/>
+    <rect x="64.0" y="122.15" width="8" height="25.7" rx="4" fill="#8070a0" opacity="0.90">
+      <animate attributeName="height" values="25.7;10.280000000000001;30.839999999999996;15.419999999999998;25.7" dur="2.7s" repeatCount="indefinite" begin="0.32s"/>
+      <animate attributeName="y" values="122.15;129.86;119.58;127.29;122.15" dur="2.7s" repeatCount="indefinite" begin="0.32s"/>
     </rect>
-    <rect x="75.0" y="130.7" width="8" height="8.6" rx="4" fill="#8070a0" opacity="0.63">
-      <animate attributeName="height" values="8.6;3.44;10.319999999999999;5.159999999999999;8.6" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
-      <animate attributeName="y" values="130.7;133.28;129.84;132.42;130.7" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
+    <rect x="75.0" y="124.75" width="8" height="20.5" rx="4" fill="#8070a0" opacity="0.82">
+      <animate attributeName="height" values="20.5;8.200000000000001;24.599999999999998;12.299999999999999;20.5" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
+      <animate attributeName="y" values="124.75;130.9;122.7;128.85;124.75" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
     </rect>
-    <rect x="86.0" y="120.0" width="8" height="30.0" rx="4" fill="#8070a0" opacity="0.97">
-      <animate attributeName="height" values="30.0;12.0;36.0;18.0;30.0" dur="1.8s" repeatCount="indefinite" begin="0.48s"/>
-      <animate attributeName="y" values="120.0;129.0;117.0;126.0;120.0" dur="1.8s" repeatCount="indefinite" begin="0.48s"/>
+    <rect x="86.0" y="121.3" width="8" height="27.4" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.4;10.96;32.879999999999995;16.439999999999998;27.4" dur="1.8s" repeatCount="indefinite" begin="0.48s"/>
+      <animate attributeName="y" values="121.3;129.52;118.56;126.78;121.3" dur="1.8s" repeatCount="indefinite" begin="0.48s"/>
     </rect>
-    <rect x="97.0" y="130.85" width="8" height="8.3" rx="4" fill="#8070a0" opacity="0.63">
-      <animate attributeName="height" values="8.3;3.3200000000000003;9.96;4.98;8.3" dur="2.1s" repeatCount="indefinite" begin="0.56s"/>
-      <animate attributeName="y" values="130.85;133.34;130.02;132.51;130.85" dur="2.1s" repeatCount="indefinite" begin="0.56s"/>
+    <rect x="97.0" y="124.25" width="8" height="21.5" rx="4" fill="#8070a0" opacity="0.84">
+      <animate attributeName="height" values="21.5;8.6;25.8;12.9;21.5" dur="2.1s" repeatCount="indefinite" begin="0.56s"/>
+      <animate attributeName="y" values="124.25;130.7;122.1;128.55;124.25" dur="2.1s" repeatCount="indefinite" begin="0.56s"/>
     </rect>
-    <rect x="108.0" y="123.65" width="8" height="22.7" rx="4" fill="#8070a0" opacity="0.85">
-      <animate attributeName="height" values="22.7;9.08;27.24;13.62;22.7" dur="2.4s" repeatCount="indefinite" begin="0.64s"/>
-      <animate attributeName="y" values="123.65;130.46;121.38;128.19;123.65" dur="2.4s" repeatCount="indefinite" begin="0.64s"/>
+    <rect x="108.0" y="123.75" width="8" height="22.5" rx="4" fill="#8070a0" opacity="0.85">
+      <animate attributeName="height" values="22.5;9.0;27.0;13.5;22.5" dur="2.4s" repeatCount="indefinite" begin="0.64s"/>
+      <animate attributeName="y" values="123.75;130.5;121.5;128.25;123.75" dur="2.4s" repeatCount="indefinite" begin="0.64s"/>
     </rect>
-    <rect x="119.0" y="129.45" width="8" height="11.1" rx="4" fill="#8070a0" opacity="0.67">
-      <animate attributeName="height" values="11.1;4.44;13.319999999999999;6.659999999999999;11.1" dur="2.7s" repeatCount="indefinite" begin="0.72s"/>
-      <animate attributeName="y" values="129.45;132.78;128.34;131.67;129.45" dur="2.7s" repeatCount="indefinite" begin="0.72s"/>
+    <rect x="119.0" y="121.4" width="8" height="27.2" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.2;10.88;32.64;16.32;27.2" dur="2.7s" repeatCount="indefinite" begin="0.72s"/>
+      <animate attributeName="y" values="121.4;129.56;118.68;126.84;121.4" dur="2.7s" repeatCount="indefinite" begin="0.72s"/>
     </rect>
-    <rect x="130.0" y="126.25" width="8" height="17.5" rx="4" fill="#8070a0" opacity="0.77">
-      <animate attributeName="height" values="17.5;7.0;21.0;10.5;17.5" dur="1.5s" repeatCount="indefinite" begin="0.8s"/>
-      <animate attributeName="y" values="126.25;131.5;124.5;129.75;126.25" dur="1.5s" repeatCount="indefinite" begin="0.8s"/>
+    <rect x="130.0" y="130.2" width="8" height="9.6" rx="4" fill="#8070a0" opacity="0.65">
+      <animate attributeName="height" values="9.6;3.84;11.52;5.76;9.6" dur="1.5s" repeatCount="indefinite" begin="0.8s"/>
+      <animate attributeName="y" values="130.2;133.08;129.24;132.12;130.2" dur="1.5s" repeatCount="indefinite" begin="0.8s"/>
     </rect>
-    <rect x="141.0" y="121.9" width="8" height="26.2" rx="4" fill="#8070a0" opacity="0.91">
-      <animate attributeName="height" values="26.2;10.48;31.439999999999998;15.719999999999999;26.2" dur="1.8s" repeatCount="indefinite" begin="0.88s"/>
-      <animate attributeName="y" values="121.9;129.76;119.28;127.14;121.9" dur="1.8s" repeatCount="indefinite" begin="0.88s"/>
+    <rect x="141.0" y="121.3" width="8" height="27.4" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.4;10.96;32.879999999999995;16.439999999999998;27.4" dur="1.8s" repeatCount="indefinite" begin="0.88s"/>
+      <animate attributeName="y" values="121.3;129.52;118.56;126.78;121.3" dur="1.8s" repeatCount="indefinite" begin="0.88s"/>
     </rect>
-    <rect x="152.0" y="126.95" width="8" height="16.1" rx="4" fill="#8070a0" opacity="0.75">
-      <animate attributeName="height" values="16.1;6.440000000000001;19.32;9.66;16.1" dur="2.1s" repeatCount="indefinite" begin="0.96s"/>
-      <animate attributeName="y" values="126.95;131.78;125.34;130.17;126.95" dur="2.1s" repeatCount="indefinite" begin="0.96s"/>
+    <rect x="152.0" y="123.05" width="8" height="23.9" rx="4" fill="#8070a0" opacity="0.87">
+      <animate attributeName="height" values="23.9;9.56;28.679999999999996;14.339999999999998;23.9" dur="2.1s" repeatCount="indefinite" begin="0.96s"/>
+      <animate attributeName="y" values="123.05;130.22;120.66;127.83;123.05" dur="2.1s" repeatCount="indefinite" begin="0.96s"/>
     </rect>
-    <rect x="163.0" y="124.85" width="8" height="20.3" rx="4" fill="#8070a0" opacity="0.82">
-      <animate attributeName="height" values="20.3;8.120000000000001;24.36;12.18;20.3" dur="2.4s" repeatCount="indefinite" begin="1.04s"/>
-      <animate attributeName="y" values="124.85;130.94;122.82;128.91;124.85" dur="2.4s" repeatCount="indefinite" begin="1.04s"/>
+    <rect x="163.0" y="120.3" width="8" height="29.4" rx="4" fill="#8070a0" opacity="0.96">
+      <animate attributeName="height" values="29.4;11.76;35.279999999999994;17.639999999999997;29.4" dur="2.4s" repeatCount="indefinite" begin="1.04s"/>
+      <animate attributeName="y" values="120.3;129.12;117.36;126.18;120.3" dur="2.4s" repeatCount="indefinite" begin="1.04s"/>
     </rect>
-    <rect x="174.0" y="127.4" width="8" height="15.2" rx="4" fill="#8070a0" opacity="0.74">
-      <animate attributeName="height" values="15.2;6.08;18.24;9.12;15.2" dur="2.7s" repeatCount="indefinite" begin="1.12s"/>
-      <animate attributeName="y" values="127.4;131.96;125.88;130.44;127.4" dur="2.7s" repeatCount="indefinite" begin="1.12s"/>
+    <rect x="174.0" y="129.25" width="8" height="11.5" rx="4" fill="#8070a0" opacity="0.68">
+      <animate attributeName="height" values="11.5;4.6000000000000005;13.799999999999999;6.8999999999999995;11.5" dur="2.7s" repeatCount="indefinite" begin="1.12s"/>
+      <animate attributeName="y" values="129.25;132.7;128.1;131.55;129.25" dur="2.7s" repeatCount="indefinite" begin="1.12s"/>
     </rect>
-    <rect x="185.0" y="119.4" width="8" height="31.2" rx="4" fill="#8070a0" opacity="0.99">
-      <animate attributeName="height" values="31.2;12.48;37.44;18.72;31.2" dur="1.5s" repeatCount="indefinite" begin="1.2s"/>
-      <animate attributeName="y" values="119.4;128.76;116.28;125.64;119.4" dur="1.5s" repeatCount="indefinite" begin="1.2s"/>
+    <rect x="185.0" y="127.55" width="8" height="14.9" rx="4" fill="#8070a0" opacity="0.73">
+      <animate attributeName="height" values="14.9;5.960000000000001;17.88;8.94;14.9" dur="1.5s" repeatCount="indefinite" begin="1.2s"/>
+      <animate attributeName="y" values="127.55;132.02;126.06;130.53;127.55" dur="1.5s" repeatCount="indefinite" begin="1.2s"/>
     </rect>
-    <rect x="196.0" y="122.7" width="8" height="24.6" rx="4" fill="#8070a0" opacity="0.88">
-      <animate attributeName="height" values="24.6;9.840000000000002;29.52;14.76;24.6" dur="1.8s" repeatCount="indefinite" begin="1.28s"/>
-      <animate attributeName="y" values="122.7;130.08;120.24;127.62;122.7" dur="1.8s" repeatCount="indefinite" begin="1.28s"/>
+    <rect x="196.0" y="129.85" width="8" height="10.3" rx="4" fill="#8070a0" opacity="0.66">
+      <animate attributeName="height" values="10.3;4.12;12.360000000000001;6.180000000000001;10.3" dur="1.8s" repeatCount="indefinite" begin="1.28s"/>
+      <animate attributeName="y" values="129.85;132.94;128.82;131.91;129.85" dur="1.8s" repeatCount="indefinite" begin="1.28s"/>
     </rect>
-    <rect x="207.0" y="130.35" width="8" height="9.3" rx="4" fill="#8070a0" opacity="0.65">
-      <animate attributeName="height" values="9.3;3.7200000000000006;11.16;5.58;9.3" dur="2.1s" repeatCount="indefinite" begin="1.36s"/>
-      <animate attributeName="y" values="130.35;133.14;129.42;132.21;130.35" dur="2.1s" repeatCount="indefinite" begin="1.36s"/>
+    <rect x="207.0" y="124.3" width="8" height="21.4" rx="4" fill="#8070a0" opacity="0.83">
+      <animate attributeName="height" values="21.4;8.56;25.679999999999996;12.839999999999998;21.4" dur="2.1s" repeatCount="indefinite" begin="1.36s"/>
+      <animate attributeName="y" values="124.3;130.72;122.16;128.58;124.3" dur="2.1s" repeatCount="indefinite" begin="1.36s"/>
     </rect>
-    <rect x="218.0" y="121.65" width="8" height="26.7" rx="4" fill="#8070a0" opacity="0.92">
-      <animate attributeName="height" values="26.7;10.68;32.04;16.02;26.7" dur="2.4s" repeatCount="indefinite" begin="1.44s"/>
-      <animate attributeName="y" values="121.65;129.66;118.98;126.99;121.65" dur="2.4s" repeatCount="indefinite" begin="1.44s"/>
+    <rect x="218.0" y="123.2" width="8" height="23.6" rx="4" fill="#8070a0" opacity="0.87">
+      <animate attributeName="height" values="23.6;9.440000000000001;28.32;14.16;23.6" dur="2.4s" repeatCount="indefinite" begin="1.44s"/>
+      <animate attributeName="y" values="123.2;130.28;120.84;127.92;123.2" dur="2.4s" repeatCount="indefinite" begin="1.44s"/>
     </rect>
-    <rect x="229.0" y="125.9" width="8" height="18.2" rx="4" fill="#8070a0" opacity="0.78">
-      <animate attributeName="height" values="18.2;7.28;21.84;10.92;18.2" dur="2.7s" repeatCount="indefinite" begin="1.52s"/>
-      <animate attributeName="y" values="125.9;131.36;124.08;129.54;125.9" dur="2.7s" repeatCount="indefinite" begin="1.52s"/>
+    <rect x="229.0" y="124.7" width="8" height="20.6" rx="4" fill="#8070a0" opacity="0.82">
+      <animate attributeName="height" values="20.6;8.24;24.720000000000002;12.360000000000001;20.6" dur="2.7s" repeatCount="indefinite" begin="1.52s"/>
+      <animate attributeName="y" values="124.7;130.88;122.64;128.82;124.7" dur="2.7s" repeatCount="indefinite" begin="1.52s"/>
     </rect>
-    <rect x="240.0" y="125.75" width="8" height="18.5" rx="4" fill="#8070a0" opacity="0.79">
-      <animate attributeName="height" values="18.5;7.4;22.2;11.1;18.5" dur="1.5s" repeatCount="indefinite" begin="1.6s"/>
-      <animate attributeName="y" values="125.75;131.3;123.9;129.45;125.75" dur="1.5s" repeatCount="indefinite" begin="1.6s"/>
+    <rect x="240.0" y="121.05" width="8" height="27.9" rx="4" fill="#8070a0" opacity="0.94">
+      <animate attributeName="height" values="27.9;11.16;33.48;16.74;27.9" dur="1.5s" repeatCount="indefinite" begin="1.6s"/>
+      <animate attributeName="y" values="121.05;129.42;118.26;126.63;121.05" dur="1.5s" repeatCount="indefinite" begin="1.6s"/>
     </rect>
-    <rect x="251.0" y="125.55" width="8" height="18.9" rx="4" fill="#8070a0" opacity="0.80">
-      <animate attributeName="height" values="18.9;7.56;22.679999999999996;11.339999999999998;18.9" dur="1.8s" repeatCount="indefinite" begin="1.68s"/>
-      <animate attributeName="y" values="125.55;131.22;123.66;129.33;125.55" dur="1.8s" repeatCount="indefinite" begin="1.68s"/>
+    <rect x="251.0" y="123.5" width="8" height="23.0" rx="4" fill="#8070a0" opacity="0.86">
+      <animate attributeName="height" values="23.0;9.200000000000001;27.599999999999998;13.799999999999999;23.0" dur="1.8s" repeatCount="indefinite" begin="1.68s"/>
+      <animate attributeName="y" values="123.5;130.4;121.2;128.1;123.5" dur="1.8s" repeatCount="indefinite" begin="1.68s"/>
     </rect>
-    <rect x="262.0" y="125.05" width="8" height="19.9" rx="4" fill="#8070a0" opacity="0.81">
-      <animate attributeName="height" values="19.9;7.96;23.88;11.94;19.9" dur="2.1s" repeatCount="indefinite" begin="1.76s"/>
-      <animate attributeName="y" values="125.05;131.02;123.06;129.03;125.05" dur="2.1s" repeatCount="indefinite" begin="1.76s"/>
+    <rect x="262.0" y="124.25" width="8" height="21.5" rx="4" fill="#8070a0" opacity="0.84">
+      <animate attributeName="height" values="21.5;8.6;25.8;12.9;21.5" dur="2.1s" repeatCount="indefinite" begin="1.76s"/>
+      <animate attributeName="y" values="124.25;130.7;122.1;128.55;124.25" dur="2.1s" repeatCount="indefinite" begin="1.76s"/>
     </rect>
-    <rect x="273.0" y="128.65" width="8" height="12.7" rx="4" fill="#8070a0" opacity="0.70">
-      <animate attributeName="height" values="12.7;5.08;15.239999999999998;7.619999999999999;12.7" dur="2.4s" repeatCount="indefinite" begin="1.84s"/>
-      <animate attributeName="y" values="128.65;132.46;127.38;131.19;128.65" dur="2.4s" repeatCount="indefinite" begin="1.84s"/>
+    <rect x="273.0" y="126.95" width="8" height="16.1" rx="4" fill="#8070a0" opacity="0.75">
+      <animate attributeName="height" values="16.1;6.440000000000001;19.32;9.66;16.1" dur="2.4s" repeatCount="indefinite" begin="1.84s"/>
+      <animate attributeName="y" values="126.95;131.78;125.34;130.17;126.95" dur="2.4s" repeatCount="indefinite" begin="1.84s"/>
     </rect>
-    <rect x="284.0" y="129.85" width="8" height="10.3" rx="4" fill="#8070a0" opacity="0.66">
-      <animate attributeName="height" values="10.3;4.12;12.360000000000001;6.180000000000001;10.3" dur="2.7s" repeatCount="indefinite" begin="1.92s"/>
-      <animate attributeName="y" values="129.85;132.94;128.82;131.91;129.85" dur="2.7s" repeatCount="indefinite" begin="1.92s"/>
+    <rect x="284.0" y="125.05" width="8" height="19.9" rx="4" fill="#8070a0" opacity="0.81">
+      <animate attributeName="height" values="19.9;7.96;23.88;11.94;19.9" dur="2.7s" repeatCount="indefinite" begin="1.92s"/>
+      <animate attributeName="y" values="125.05;131.02;123.06;129.03;125.05" dur="2.7s" repeatCount="indefinite" begin="1.92s"/>
     </rect>
-    <rect x="295.0" y="121.6" width="8" height="26.8" rx="4" fill="#8070a0" opacity="0.92">
-      <animate attributeName="height" values="26.8;10.72;32.16;16.08;26.8" dur="1.5s" repeatCount="indefinite" begin="2.0s"/>
-      <animate attributeName="y" values="121.6;129.64;118.92;126.96000000000001;121.6" dur="1.5s" repeatCount="indefinite" begin="2.0s"/>
+    <rect x="295.0" y="129.0" width="8" height="12.0" rx="4" fill="#8070a0" opacity="0.69">
+      <animate attributeName="height" values="12.0;4.800000000000001;14.399999999999999;7.199999999999999;12.0" dur="1.5s" repeatCount="indefinite" begin="2.0s"/>
+      <animate attributeName="y" values="129.0;132.6;127.8;131.4;129.0" dur="1.5s" repeatCount="indefinite" begin="2.0s"/>
     </rect>
-    <rect x="306.0" y="129.65" width="8" height="10.7" rx="4" fill="#8070a0" opacity="0.67">
-      <animate attributeName="height" values="10.7;4.28;12.839999999999998;6.419999999999999;10.7" dur="1.8s" repeatCount="indefinite" begin="2.08s"/>
-      <animate attributeName="y" values="129.65;132.86;128.58;131.79;129.65" dur="1.8s" repeatCount="indefinite" begin="2.08s"/>
+    <rect x="306.0" y="121.25" width="8" height="27.5" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.5;11.0;33.0;16.5;27.5" dur="1.8s" repeatCount="indefinite" begin="2.08s"/>
+      <animate attributeName="y" values="121.25;129.5;118.5;126.75;121.25" dur="1.8s" repeatCount="indefinite" begin="2.08s"/>
     </rect>
-    <rect x="317.0" y="122.7" width="8" height="24.6" rx="4" fill="#8070a0" opacity="0.88">
-      <animate attributeName="height" values="24.6;9.840000000000002;29.52;14.76;24.6" dur="2.1s" repeatCount="indefinite" begin="2.16s"/>
-      <animate attributeName="y" values="122.7;130.08;120.24;127.62;122.7" dur="2.1s" repeatCount="indefinite" begin="2.16s"/>
+    <rect x="317.0" y="122.35" width="8" height="25.3" rx="4" fill="#8070a0" opacity="0.90">
+      <animate attributeName="height" values="25.3;10.120000000000001;30.36;15.18;25.3" dur="2.1s" repeatCount="indefinite" begin="2.16s"/>
+      <animate attributeName="y" values="122.35;129.94;119.82;127.41;122.35" dur="2.1s" repeatCount="indefinite" begin="2.16s"/>
     </rect>
-    <rect x="328.0" y="130.95" width="8" height="8.1" rx="4" fill="#8070a0" opacity="0.63">
-      <animate attributeName="height" values="8.1;3.24;9.719999999999999;4.859999999999999;8.1" dur="2.4s" repeatCount="indefinite" begin="2.24s"/>
-      <animate attributeName="y" values="130.95;133.38;130.14;132.57;130.95" dur="2.4s" repeatCount="indefinite" begin="2.24s"/>
+    <rect x="328.0" y="123.2" width="8" height="23.6" rx="4" fill="#8070a0" opacity="0.87">
+      <animate attributeName="height" values="23.6;9.440000000000001;28.32;14.16;23.6" dur="2.4s" repeatCount="indefinite" begin="2.24s"/>
+      <animate attributeName="y" values="123.2;130.28;120.84;127.92;123.2" dur="2.4s" repeatCount="indefinite" begin="2.24s"/>
     </rect>
-    <rect x="339.0" y="121.0" width="8" height="28.0" rx="4" fill="#8070a0" opacity="0.94">
-      <animate attributeName="height" values="28.0;11.200000000000001;33.6;16.8;28.0" dur="2.7s" repeatCount="indefinite" begin="2.32s"/>
-      <animate attributeName="y" values="121.0;129.4;118.2;126.6;121.0" dur="2.7s" repeatCount="indefinite" begin="2.32s"/>
+    <rect x="339.0" y="129.5" width="8" height="11.0" rx="4" fill="#8070a0" opacity="0.67">
+      <animate attributeName="height" values="11.0;4.4;13.2;6.6;11.0" dur="2.7s" repeatCount="indefinite" begin="2.32s"/>
+      <animate attributeName="y" values="129.5;132.8;128.4;131.7;129.5" dur="2.7s" repeatCount="indefinite" begin="2.32s"/>
     </rect>
-    <rect x="350.0" y="127.45" width="8" height="15.1" rx="4" fill="#8070a0" opacity="0.74">
-      <animate attributeName="height" values="15.1;6.04;18.119999999999997;9.059999999999999;15.1" dur="1.5s" repeatCount="indefinite" begin="2.4s"/>
-      <animate attributeName="y" values="127.45;131.98;125.94;130.47;127.45" dur="1.5s" repeatCount="indefinite" begin="2.4s"/>
+    <rect x="350.0" y="130.1" width="8" height="9.8" rx="4" fill="#8070a0" opacity="0.65">
+      <animate attributeName="height" values="9.8;3.9200000000000004;11.76;5.88;9.8" dur="1.5s" repeatCount="indefinite" begin="2.4s"/>
+      <animate attributeName="y" values="130.1;133.04;129.12;132.06;130.1" dur="1.5s" repeatCount="indefinite" begin="2.4s"/>
     </rect>
-    <rect x="361.0" y="124.55" width="8" height="20.9" rx="4" fill="#8070a0" opacity="0.83">
-      <animate attributeName="height" values="20.9;8.36;25.08;12.54;20.9" dur="1.8s" repeatCount="indefinite" begin="2.48s"/>
-      <animate attributeName="y" values="124.55;130.82;122.46000000000001;128.73;124.55" dur="1.8s" repeatCount="indefinite" begin="2.48s"/>
+    <rect x="361.0" y="119.7" width="8" height="30.6" rx="4" fill="#8070a0" opacity="0.98">
+      <animate attributeName="height" values="30.6;12.240000000000002;36.72;18.36;30.6" dur="1.8s" repeatCount="indefinite" begin="2.48s"/>
+      <animate attributeName="y" values="119.7;128.88;116.64;125.82;119.7" dur="1.8s" repeatCount="indefinite" begin="2.48s"/>
     </rect>
-    <rect x="372.0" y="130.4" width="8" height="9.2" rx="4" fill="#8070a0" opacity="0.64">
-      <animate attributeName="height" values="9.2;3.6799999999999997;11.04;5.52;9.2" dur="2.1s" repeatCount="indefinite" begin="2.56s"/>
-      <animate attributeName="y" values="130.4;133.16;129.48;132.24;130.4" dur="2.1s" repeatCount="indefinite" begin="2.56s"/>
+    <rect x="372.0" y="120.8" width="8" height="28.4" rx="4" fill="#8070a0" opacity="0.94">
+      <animate attributeName="height" values="28.4;11.36;34.08;17.04;28.4" dur="2.1s" repeatCount="indefinite" begin="2.56s"/>
+      <animate attributeName="y" values="120.8;129.32;117.96000000000001;126.48;120.8" dur="2.1s" repeatCount="indefinite" begin="2.56s"/>
     </rect>
-    <rect x="383.0" y="122.2" width="8" height="25.6" rx="4" fill="#8070a0" opacity="0.90">
-      <animate attributeName="height" values="25.6;10.240000000000002;30.72;15.36;25.6" dur="2.4s" repeatCount="indefinite" begin="2.64s"/>
-      <animate attributeName="y" values="122.2;129.88;119.64;127.32;122.2" dur="2.4s" repeatCount="indefinite" begin="2.64s"/>
+    <rect x="383.0" y="122.9" width="8" height="24.2" rx="4" fill="#8070a0" opacity="0.88">
+      <animate attributeName="height" values="24.2;9.68;29.04;14.52;24.2" dur="2.4s" repeatCount="indefinite" begin="2.64s"/>
+      <animate attributeName="y" values="122.9;130.16;120.48;127.74;122.9" dur="2.4s" repeatCount="indefinite" begin="2.64s"/>
     </rect>
-    <rect x="394.0" y="125.8" width="8" height="18.4" rx="4" fill="#8070a0" opacity="0.79">
-      <animate attributeName="height" values="18.4;7.359999999999999;22.08;11.04;18.4" dur="2.7s" repeatCount="indefinite" begin="2.72s"/>
-      <animate attributeName="y" values="125.8;131.32;123.96000000000001;129.48;125.8" dur="2.7s" repeatCount="indefinite" begin="2.72s"/>
+    <rect x="394.0" y="128.5" width="8" height="13.0" rx="4" fill="#8070a0" opacity="0.70">
+      <animate attributeName="height" values="13.0;5.2;15.6;7.8;13.0" dur="2.7s" repeatCount="indefinite" begin="2.72s"/>
+      <animate attributeName="y" values="128.5;132.4;127.2;131.1;128.5" dur="2.7s" repeatCount="indefinite" begin="2.72s"/>
     </rect>
-    <rect x="405.0" y="128.8" width="8" height="12.4" rx="4" fill="#8070a0" opacity="0.69">
-      <animate attributeName="height" values="12.4;4.960000000000001;14.879999999999999;7.4399999999999995;12.4" dur="1.5s" repeatCount="indefinite" begin="2.8000000000000003s"/>
-      <animate attributeName="y" values="128.8;132.52;127.56;131.28;128.8" dur="1.5s" repeatCount="indefinite" begin="2.8000000000000003s"/>
+    <rect x="405.0" y="129.05" width="8" height="11.9" rx="4" fill="#8070a0" opacity="0.69">
+      <animate attributeName="height" values="11.9;4.760000000000001;14.28;7.14;11.9" dur="1.5s" repeatCount="indefinite" begin="2.8000000000000003s"/>
+      <animate attributeName="y" values="129.05;132.62;127.86;131.43;129.05" dur="1.5s" repeatCount="indefinite" begin="2.8000000000000003s"/>
     </rect>
-    <rect x="416.0" y="122.35" width="8" height="25.3" rx="4" fill="#8070a0" opacity="0.90">
-      <animate attributeName="height" values="25.3;10.120000000000001;30.36;15.18;25.3" dur="1.8s" repeatCount="indefinite" begin="2.88s"/>
-      <animate attributeName="y" values="122.35;129.94;119.82;127.41;122.35" dur="1.8s" repeatCount="indefinite" begin="2.88s"/>
+    <rect x="416.0" y="121.4" width="8" height="27.2" rx="4" fill="#8070a0" opacity="0.93">
+      <animate attributeName="height" values="27.2;10.88;32.64;16.32;27.2" dur="1.8s" repeatCount="indefinite" begin="2.88s"/>
+      <animate attributeName="y" values="121.4;129.56;118.68;126.84;121.4" dur="1.8s" repeatCount="indefinite" begin="2.88s"/>
     </rect>
-    <rect x="427.0" y="123.9" width="8" height="22.2" rx="4" fill="#8070a0" opacity="0.85">
-      <animate attributeName="height" values="22.2;8.88;26.639999999999997;13.319999999999999;22.2" dur="2.1s" repeatCount="indefinite" begin="2.96s"/>
-      <animate attributeName="y" values="123.9;130.56;121.68;128.34;123.9" dur="2.1s" repeatCount="indefinite" begin="2.96s"/>
+    <rect x="427.0" y="127.05" width="8" height="15.9" rx="4" fill="#8070a0" opacity="0.75">
+      <animate attributeName="height" values="15.9;6.36;19.08;9.54;15.9" dur="2.1s" repeatCount="indefinite" begin="2.96s"/>
+      <animate attributeName="y" values="127.05;131.82;125.46000000000001;130.23;127.05" dur="2.1s" repeatCount="indefinite" begin="2.96s"/>
     </rect>
-    <rect x="438.0" y="130.05" width="8" height="9.9" rx="4" fill="#8070a0" opacity="0.65">
-      <animate attributeName="height" values="9.9;3.9600000000000004;11.88;5.94;9.9" dur="2.4s" repeatCount="indefinite" begin="3.04s"/>
-      <animate attributeName="y" values="130.05;133.02;129.06;132.03;130.05" dur="2.4s" repeatCount="indefinite" begin="3.04s"/>
+    <rect x="438.0" y="123.15" width="8" height="23.7" rx="4" fill="#8070a0" opacity="0.87">
+      <animate attributeName="height" values="23.7;9.48;28.439999999999998;14.219999999999999;23.7" dur="2.4s" repeatCount="indefinite" begin="3.04s"/>
+      <animate attributeName="y" values="123.15;130.26;120.78;127.89;123.15" dur="2.4s" repeatCount="indefinite" begin="3.04s"/>
     </rect>
-    <rect x="449.0" y="123.9" width="8" height="22.2" rx="4" fill="#8070a0" opacity="0.85">
-      <animate attributeName="height" values="22.2;8.88;26.639999999999997;13.319999999999999;22.2" dur="2.7s" repeatCount="indefinite" begin="3.12s"/>
-      <animate attributeName="y" values="123.9;130.56;121.68;128.34;123.9" dur="2.7s" repeatCount="indefinite" begin="3.12s"/>
+    <rect x="449.0" y="127.65" width="8" height="14.7" rx="4" fill="#8070a0" opacity="0.73">
+      <animate attributeName="height" values="14.7;5.88;17.639999999999997;8.819999999999999;14.7" dur="2.7s" repeatCount="indefinite" begin="3.12s"/>
+      <animate attributeName="y" values="127.65;132.06;126.18;130.59;127.65" dur="2.7s" repeatCount="indefinite" begin="3.12s"/>
     </rect>
   </g>
 
   <!-- Track info -->
-  <text x="240" y="178" font-family="'Segoe UI', 'SF Pro Display', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#2a2a3a" text-anchor="middle" letter-spacing="0.5">半句再見</text>
-  <text x="240" y="198" font-family="'Segoe UI', sans-serif" font-size="12" fill="#6a6a80" text-anchor="middle">FROM &quot;AT CAFÉ 6&quot; / MAIN THEME SO...</text>
+  <text x="240" y="178" font-family="'Segoe UI', 'SF Pro Display', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#2a2a3a" text-anchor="middle" letter-spacing="0.5">反方向的鐘</text>
+  <text x="240" y="198" font-family="'Segoe UI', sans-serif" font-size="12" fill="#6a6a80" text-anchor="middle">JAY CHOU</text>
 
   <!-- Bottom accent line -->
   <rect x="180" y="214" width="120" height="2" rx="1" fill="url(#accentGrad)" opacity="0.4"/>
